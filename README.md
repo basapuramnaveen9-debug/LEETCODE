@@ -4,10 +4,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/basapuramnaveen9-debug/LEETCODE/tree/master/0001-two-sum) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/basapuramnaveen9-debug/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/basapuramnaveen9-debug/LEETCODE/tree/master/0001-two-sum) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/basapuramnaveen9-debug/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
